@@ -39,3 +39,7 @@ I was suprised to see the huge cost difference between both scenarios. With scen
 (Optional) Anything interesting you found while exploring the calculator beyond the two required scenarios — include this only if you chose to explore further.
 A sentence on how the two scenarios compare — what does the cost difference tell you about when a GPU instance is or isn't worth it? 
 # These scenarios tell me that GPU instance are only worth it when additional processing power is needed, for example for machine learning or large analytical workload. When it's not needed for example when making simpler applications something standard is more practical and more affordable. 
+
+
+Video Link: 
+https://youtu.be/wZmef3MqEsk 

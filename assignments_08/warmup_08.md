@@ -70,9 +70,13 @@
 #For each of the four scenarios below, identify which service category from the taxonomy table applies (e.g., "object storage", "managed relational DB", "LLM API", "serverless compute") and name one specific provider or product that offers it.
 
 #You need to store 10 TB of image files and retrieve them by filename from any machine.
+    - Service: Object Storage. Example provider: AMAZON S3  
 #You need to run an ML training job on a GPU for four hours, then shut it down.
+    - Service Category: Compute (cloud compute) Example provider: AWS EC2 GPU instance.  
 #You need to host a web API that automatically scales up when traffic spikes and scales down when it quiets.
+    - Service Category: Serverless Compute  Example provider: AWS Lambda
 #You need to send structured data to a large language model and get a text response back.
+    - Service Category: LLM API  Example provider: OpenAI API 
 
 # --- Cloud Landscape Question 4 --- # 
 #The lesson says most projects don't use one provider for everything. Describe a simple data project of your own design 
